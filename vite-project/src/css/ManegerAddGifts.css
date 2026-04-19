@@ -1,0 +1,162 @@
+/* ===== מבנה כללי ===== */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #fffdf0;
+  display: flex;
+  justify-content: center;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 80px; /* מקום לתפריט קבוע */
+  overflow-x: hidden;
+}
+
+/* ===== תפריט עליון ===== */
+.top-bar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 12px 20px;
+  display: flex;
+
+  gap: 20px;
+    justify-content: center;            /* מימין לשמאל */
+  z-index: 1000;
+}
+
+.top-bar a {
+  color: #689f38;             /* ירוק רגוע */
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  display: inline-flex;       
+  flex-direction: row-reverse;/* קודם טקסט, אחריו אייקון */
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.top-bar a:hover {
+  background-color: #f2f7e4; 
+  color: #33691e;
+}
+
+/* ===== רקעים ===== */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.7;
+  z-index: -2;
+}
+
+.bubble:nth-of-type(1) {
+  width: 300px; height: 300px;
+  top: 20%; right: 10%;
+  background: #fbd785;
+}
+.bubble:nth-of-type(2) {
+  width: 200px; height: 200px;
+  bottom: 10%; left: 15%;
+  background: #d4e9b2;
+}
+.bubble:nth-of-type(3) {
+  width: 150px; height: 150px;
+  top: 60%; right: 20%;
+  background: #fbd785;
+}
+.bubble:nth-of-type(4) {
+  width: 250px; height: 250px;
+  bottom: 15%; right: 5%;
+  background: #f5c953;
+}
+
+/* ===== טופס ===== */
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 380px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  color: #4caf50;
+}
+
+/* כל האלמנטים בטופס */
+form input,
+form select,
+form button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus,
+form select:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76,175,80,0.3);
+}
+
+/* ===== העלאת תמונה ===== */
+.upload-label {
+  display: block;
+  background: #fbd785;
+  color: #333;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.upload-label:hover {
+  background: #f5c953;
+}
+
+#picture {
+  display: none;
+}
+
+/* Preview של התמונה */
+#preview-container {
+  margin: 15px 0;
+}
+#preview {
+  width: 100%;
+  max-height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #eee;
+  display: none;
+}
+
+/* ===== כפתור ===== */
+button {
+  background: #4caf50;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #45a049;
+}
+

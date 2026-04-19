@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="he">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ניהול הזמנות - Fitness</title>
+    <link rel="stylesheet" href="../css/orderIntrouce.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <!-- 🔹 תפריט עליון -->
+      <nav class="top-bar" role="navigation" aria-label="Main menu">
+  <div class="nav-inner">
+    <a href="/src/html/MangerAddTask.html"><i class="fa-solid fa-tasks"></i> הוספת משימה</a>
+    <a href="/src/html/ManegerAddGifts.html"><i class="fa-solid fa-gift"></i> הוספת הטבה/מתנה</a>
+    <a href="/src/html/clientIntroduce.html"><i class="fa-solid fa-users"></i> ניהול לקוחות</a>
+    <a href="/src/html/orderIntrouce.html"><i class="fa-solid fa-box"></i> ניהול הזמנות</a>
+    <a href="/src/html/taskIntroduce.html"><i class="fa-solid fa-list-check"></i> ניהול משימות</a>
+  </div>
+</nav>
+
+
+ <div class="extra-shape"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <div class="dashboard-container">
+      <div class="logo">
+        <img src="../image/logo.jpg" alt="Fitness Logo" />
+      </div>
+      <h2>ניהול הזמנות</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>תאריך הזמנה</th>
+              <th>מחיר</th>
+              <th>רשימת מוצרים</th>
+            </tr>
+          </thead>
+          <tbody id="orders-table-body">
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="websiteby">
+      WebSite by A&Y&H
+    </div>
+    <script type="module" src="../js/orderIntrouce.js"></script>
+  </body>
+</html>

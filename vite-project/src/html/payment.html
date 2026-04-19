@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>עמוד תשלום</title>
+ <link rel="stylesheet" href="../css/payment.css">
+</head>
+<body>
+
+ <div class="extra-shape"></div>
+
+ <div class="bubble"></div>
+ <div class="bubble"></div>
+ <div class="bubble"></div>
+ <div class="bubble"></div>
+
+ <div class="form-container">
+ 
+ <h2>עמוד תשלום</h2>
+
+ <p>יש לך <span id="user-points">0</span> נקודות</p>
+
+ <label for="points-to-use">כמה נקודות ברצונך לממש:</label>
+ <input type="number" id="points-to-use" min="0" value="0">
+ <button id="apply-points">ממש</button>
+ <p id="points-error" style="color:red; display:none;">אין לך מספיק נקודות!</p>
+
+ <h3>סכום לתשלום: ₪<span id="total-price">0</span></h3>
+
+ <div id="credit-card-section">
+ <h3>תשלום בכרטיס אשראי</h3>
+ <form id="payment-form">
+ <label for="credit-card-number">מספר כרטיס אשראי:</label>
+ <input type="text" id="credit-card-number" required><br><br>
+
+ <label for="expiry-date">תוקף:</label>
+ <input type="month" id="expiry-date" required><br><br>
+
+ <label for="cvv">CVV:</label>
+ <input type="text" id="cvv" required><br><br>
+
+ <button type="submit">שלם עכשיו</button>
+ </form>
+ </div>
+
+ </div>
+ <div class="websiteby">
+    WebSite by A&Y&H
+  </div>
+ <script type="module" src="../js/payment.js"></script>
+</body>
+</html>

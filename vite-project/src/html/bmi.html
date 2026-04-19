@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מחשבון BMI</title>
+    <link rel="stylesheet" href="/src/css/bmi.css">
+</head>
+<body>
+    <nav class="top-bar">
+        <a href="/src/html/personalarea.html"
+          ><i class="fa-solid fa-users"></i>הנקודות שלי💵</a
+        >
+        <a href="/src/html/task.html"
+          ><i class="fa-solid fa-tasks"></i>משימות</a
+        >
+        <a href="/src/html/gift.html"
+          ><i class="fa-solid fa-gift"></i>מוצרים/הטבות</a
+        >
+        <a href="/src/html/bmi.html"
+          ><i class="fa-solid fa-box"></i>מחשבון BMI</a
+        >
+      </nav>
+    <div class="bmi-container">
+        <h1>מחשבון BMI</h1>
+        <div class="input-group">
+            <label for="weight">משקל (ק"ג):</label>
+            <input type="number" id="weight" step="0.1" placeholder="הכנס משקל" required>
+        </div>
+        <div class="input-group">
+            <label for="height">גובה (ס"מ):</label>
+            <input type="number" id="height" step="1" placeholder="הכנס גובה" required>
+        </div>
+        <button id="calculateBtn">חשב BMI</button>
+         <img src="/src/image/logo.jpg" alt="Healthy Logo" style="height:100px; margin-bottom:20px;">
+        <div id="result" class="result"></div>
+    </div>
+<div class="websiteby">
+  WebSite by A&Y&H
+</div>
+    <script src="/src/js/bmi.js"></script>
+</body>
+</html>

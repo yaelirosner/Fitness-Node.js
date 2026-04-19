@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="he">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>קנייה בעזרת נקודות</title>
+    <link rel="stylesheet" href="../css/gift.css" />
+  </head>
+  <body>
+    <nav class="top-bar">
+      <a href="/src/html/personalarea.html"
+        ><i class="fa-solid fa-users"></i>הנקודות שלי💵</a
+      >
+      <a href="/src/html/task.html"
+        ><i class="fa-solid fa-tasks"></i>משימות</a
+      >
+      <a href="/src/html/gift.html"
+        ><i class="fa-solid fa-gift"></i>מוצרים/הטבות</a
+      >
+      <a href="/src/html/bmi.html"
+        ><i class="fa-solid fa-box"></i>מחשבון BMI</a
+      >
+    </nav>
+    <h1>שלום <span id="user-name"></span></h1>
+    <p>יש לך <span id="user-points"></span> נקודות</p>
+
+    <h2>בחר מתנה</h2>
+
+    <!-- חיפוש וסינון -->
+    <div class="filters">
+      <input type="text" id="search-input" placeholder="חפש מוצר..." />
+      <select id="sort-select">
+        <option value="default">מיון</option>
+        <option value="low-to-high">מחיר: נמוך לגבוה</option>
+        <option value="high-to-low">מחיר: גבוה לנמוך</option>
+      </select>
+      <input type="number" id="min-price" placeholder="מחיר מינ'" />
+      <input type="number" id="max-price" placeholder="מחיר מקס'" />
+      <button id="filter-btn">סנן</button>
+    </div>
+
+    <div id="gift-container"></div>
+
+    <div id="cart">
+      <h3>העגלה שלך</h3>
+      <ul id="cart-items"></ul>
+      <p id="total-price">סה"כ: ₪0</p>
+      <button id="checkout-btn">לשלם</button>
+    </div>
+    <div class="websiteby">
+      WebSite by A&Y&H
+    </div>
+    <script type="module" src="../js/gift.js"></script>
+  </body>
+</html>

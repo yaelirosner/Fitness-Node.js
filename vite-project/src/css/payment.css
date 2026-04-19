@@ -1,0 +1,214 @@
+body {
+ margin: 0;
+ font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+ min-height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: flex-start;
+ direction: rtl;
+ overflow-y: scroll;
+ overflow-x: hidden;
+ padding: 50px 20px 20px 20px;
+ box-sizing: border-box;
+ background: #fffde7;
+ position: relative;
+}
+
+/* שכבות צבע אורגניות */
+body::before {
+ content: "";
+ position: absolute;
+ top: -200px;
+ left: -150px;
+ width: 700px;
+ height: 700px;
+ background: #8bc34a;
+ border-radius: 50% 50% 40% 60%;
+ opacity: 0.35;
+ z-index: 1;
+}
+
+body::after {
+ content: "";
+ position: absolute;
+ bottom: -250px;
+ right: -200px;
+ width: 800px;
+ height: 800px;
+ background: #ff9800;
+ border-radius: 60% 40% 50% 50%;
+ opacity: 0.3;
+ z-index: 1;
+}
+
+.extra-shape {
+ position: absolute;
+ background: #cddc39;
+ border-radius: 45% 55% 50% 50%;
+ width: 500px;
+ height: 500px;
+ top: 100px;
+ right: -150px;
+ opacity: 0.25;
+ z-index: 1;
+}
+
+/* בועות קטנות */
+.bubble {
+ position: absolute;
+ background-color: rgba(255, 193, 7, 0.25);
+ border-radius: 50%;
+ width: 20px;
+ height: 20px;
+ animation: rise 10s linear infinite;
+}
+
+.bubble:nth-child(2) {
+ left: 30%;
+ animation-duration: 12s;
+ width: 15px;
+ height: 15px;
+}
+.bubble:nth-child(3) {
+ left: 60%;
+ animation-duration: 14s;
+ width: 25px;
+ height: 25px;
+}
+.bubble:nth-child(4) {
+ left: 80%;
+ animation-duration: 11s;
+ width: 18px;
+ height: 18px;
+}
+
+@keyframes rise {
+ 0% {
+ transform: translateY(100vh) scale(0.5);
+ opacity: 0.2;
+ }
+ 50% {
+ opacity: 0.4;
+ }
+ 100% {
+ transform: translateY(-50px) scale(1);
+ opacity: 0;
+ }
+}
+
+/* קונטיינר הטופס הראשי */
+.form-container {
+ background: rgba(255, 255, 255, 0.95);
+ padding: 30px;
+ border-radius: 20px;
+ box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+ width: 100%;
+ max-width: 450px;
+ text-align: center;
+ position: relative;
+ z-index: 10;
+}
+
+.form-container h2,
+.form-container h3 {
+ margin-bottom: 25px;
+ color: #689f38;
+ font-size: 1.4rem;
+}
+
+/* קלט */
+.form-container input {
+ width: 100%;
+ padding: 12px 15px;
+ margin: 10px 0;
+ border: 1px solid #cddc39;
+ border-radius: 10px;
+ font-size: 1rem;
+ transition: all 0.3s ease;
+ box-sizing: border-box;
+}
+
+.form-container input:focus {
+ border-color: #ffb300;
+ box-shadow: 0 0 8px #ffb300;
+ outline: none;
+}
+
+/* כפתורים */
+.form-container button {
+ width: 100%;
+ padding: 12px;
+ margin-top: 15px;
+ background-color: #8bc34a;
+ border: none;
+ color: white;
+ font-size: 1.1rem;
+ border-radius: 10px;
+ cursor: pointer;
+ transition: all 0.3s ease;
+}
+
+.form-container button#apply-points {
+ width: auto;
+ padding: 8px 15px;
+ margin-right: 5px;
+ font-size: 0.9rem;
+}
+
+.form-container button:hover {
+ background-color: #9ccc65;
+ transform: translateY(-3px);
+ box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* הודעות שגיאה וטקסט רגיל */
+.form-container p,
+.form-container label {
+ color: #555;
+ margin: 10px 0;
+ text-align: right;
+ width: 100%;
+ display: block;
+}
+
+.form-container p#points-error {
+ color: red;
+ font-size: 0.9rem;
+ margin-top: -5px;
+}
+
+/* מבנה פנימי של הקונטיינר */
+#credit-card-section {
+ text-align: right;
+}
+
+/* התאמה למסכים קטנים */
+@media (max-width: 480px) {
+ body {
+ padding: 10px;
+ }
+ .form-container {
+ padding: 20px;
+ border-radius: 15px;
+ }
+ .form-container h2,
+ .form-container h3 {
+ font-size: 1.2rem;
+ }
+ .form-container button {
+ font-size: 1rem;
+ padding: 10px;
+ }
+}
+.websiteby{
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px; /* גובה המלבן */
+    background-color: #d3d0d0;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    line-height: 50px; /* מרכזת את הטקסט אנכית */
+}

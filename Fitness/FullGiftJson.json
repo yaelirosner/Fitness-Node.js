@@ -1,0 +1,300 @@
+[{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f982"
+  },
+  "nameG": "בקבוק מים חכם (Smart Water Bottle)",
+  "picture": "בקבוק מים חכם.jpg",
+  "points": 500,
+  "amount": 15,
+  "price": 85
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f983"
+  },
+  "nameG": "רצועות התנגדות (סט 5 רמות)",
+  "picture": "רצועת התנגדות.jpg",
+  "points": 350,
+  "amount": 30,
+  "price": 40
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f984"
+  },
+  "nameG": "מחברת אימונים ויומן אכילה",
+  "picture": "יומן אכילה.jpg",
+  "points": 200,
+  "amount": 50,
+  "price": 25
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f985"
+  },
+  "nameG": "חבל קפיצה מתכוונן מהיר",
+  "picture": "חבל קפיצה מתכוונן.jpg",
+  "points": 150,
+  "amount": 45,
+  "price": 30
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f986"
+  },
+  "nameG": "כדור פיטבול 65 ס\"מ",
+  "picture": "כדור פיטבול.jpg",
+  "points": 450,
+  "amount": 10,
+  "price": 70
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f987"
+  },
+  "nameG": "חטיף חלבון איכותי (מארז 10 יח')",
+  "picture": "חטיף חלבון.jpg",
+  "points": 100,
+  "amount": 80,
+  "price": 55
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f988"
+  },
+  "nameG": "מגבת אימון מיקרופייבר",
+  "picture": "מגבת אימון.jpg",
+  "points": 120,
+  "amount": 60,
+  "price": 15
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f989"
+  },
+  "nameG": "שעון דופק חכם (בסיסי)",
+  "picture": "שעון דופק חכם.jpg",
+  "points": 1200,
+  "amount": 5,
+  "price": 180
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f98a"
+  },
+  "nameG": "בקבוק שייקר איכותי 700 מ\"ל",
+  "picture": "בקבוק שייקר.jpg",
+  "points": 80,
+  "amount": 100,
+  "price": 10
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f98b"
+  },
+  "nameG": "תרסיס ניקוי אנטי-בקטריאלי למזרני יוגה/ציוד",
+  "picture": "תרסיס ניקוי.jpg",
+  "points": 180,
+  "amount": 25,
+  "price": 35
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f98c"
+  },
+  "nameG": "מזרן יוגה/פילאטיס עבה (10 מ\"מ)",
+  "picture": "מזרן יוגה.jpg",
+  "points": 700,
+  "amount": 20,
+  "price": 95
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f98d"
+  },
+  "nameG": "כפפות אימון עם ריפוד לידיים",
+  "picture": "כפפות אימון.jpg",
+  "points": 280,
+  "amount": 35,
+  "price": 50
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f98e"
+  },
+  "nameG": "רולר עיסוי באורך מלא",
+  "picture": "רולר עיסוי.jpg",
+  "points": 600,
+  "amount": 12,
+  "price": 110
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f98f"
+  },
+  "nameG": "קופסת אוכל תרמית לשמירה על טריות",
+  "picture": "קופסאת אוכל תרמית.jpg",
+  "points": 220,
+  "amount": 40,
+  "price": 35
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f990"
+  },
+  "nameG": "כרטיס כניסה חד-פעמי לחוג סטודיו",
+  "picture": "כרטיס לסטודיו.jpg",
+  "points": 400,
+  "amount": 20,
+  "price": 60
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f991"
+  },
+  "nameG": "משקל גוף דיגיטלי חכם (עם אפליקציה)",
+  "picture": "משקל.jpg",
+  "points": 950,
+  "amount": 8,
+  "price": 150
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f992"
+  },
+  "nameG": "כדור עיסוי קטן",
+  "picture": "כדור עיסוי.jpg",
+  "points": 130,
+  "amount": 55,
+  "price": 20
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f993"
+  },
+  "nameG": "כובע בייסבול נושם לאימונים",
+  "picture": "כובע בייסבול.jpg",
+  "points": 180,
+  "amount": 70,
+  "price": 25
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f994"
+  },
+  "nameG": "ערכת טעימות חלבון צמחי (3 מנות)",
+  "picture": "חלבון צמחי.jpg",
+  "points": 250,
+  "amount": 30,
+  "price": 45
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f995"
+  },
+  "nameG": "סט גומיות מיני לרגליים (Mini Bands)",
+  "picture": "סט גומיות.jpg",
+  "points": 270,
+  "amount": 50,
+  "price": 35
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f996"
+  },
+  "nameG": "מארז גרבי ספורט (3 זוגות)",
+  "picture": "גרבי ספורט.jpg",
+  "points": 190,
+  "amount": 65,
+  "price": 40
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f997"
+  },
+  "nameG": "מחזיק טלפון זרוע לאימון ריצה",
+  "picture": "מחזיק טלפון.jpg",
+  "points": 160,
+  "amount": 40,
+  "price": 25
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f998"
+  },
+  "nameG": "שמן אתרי מרגיע לשרירים (Lavender)",
+  "picture": "שמן אתרי.jpg",
+  "points": 300,
+  "amount": 20,
+  "price": 55
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f999"
+  },
+  "nameG": "משקולות ידיים 1 ק\"ג (זוג)",
+  "picture": "משקולות.jpg",
+  "points": 420,
+  "amount": 18,
+  "price": 65
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f99a"
+  },
+  "nameG": "מארז ויטמינים יומי (אספקה לחודש)",
+  "picture": "ויטמינים.jpg",
+  "points": 550,
+  "amount": 15,
+  "price": 100
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f99b"
+  },
+  "nameG": "כרית חימום/קירור גמישה לפציעות",
+  "picture": "כרית.JPG",
+  "points": 170,
+  "amount": 25,
+  "price": 30
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f99c"
+  },
+  "nameG": "תערובת חליטת צמחים לניקוי רעלים",
+  "picture": "חליטת צמחים.jpg",
+  "points": 210,
+  "amount": 30,
+  "price": 45
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f99d"
+  },
+  "nameG": "חגורת ריצה עם כיס לטלפון ומפתחות",
+  "picture": "חגורת ריצה.jpg",
+  "points": 240,
+  "amount": 35,
+  "price": 40
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f99e"
+  },
+  "nameG": "דילוגי קרסול/יד מתכווננים (זוג)",
+  "picture": "דילוגי קרסול.JPG",
+  "points": 480,
+  "amount": 10,
+  "price": 80
+},
+{
+  "_id": {
+    "$oid": "68f248151c0a14bab060f99f"
+  },
+  "nameG": "מד צעדים (Pedometer) פשוט וקל",
+  "picture": "מד צעדים.jpg",
+  "points": 320,
+  "amount": 22,
+  "price": 55
+}]

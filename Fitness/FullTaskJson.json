@@ -1,0 +1,189 @@
+[{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f966"
+  },
+  "desc": "לרוץ 10 דקות סביב הבית או בפארק",
+  "points": 10,
+  "ageCategory": "younger",
+  "picture": "/pictures/ריצה 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f967"
+  },
+  "desc": "לאכול 3 פירות במשך היום",
+  "points": 8,
+  "ageCategory": "younger",
+  "picture": "/pictures/פירות 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f968"
+  },
+  "desc": "לשתות 5 כוסות מים ביום",
+  "points": 6,
+  "ageCategory": "younger",
+  "picture": "/pictures/לשתות מים 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f969"
+  },
+  "desc": "לעשות 15 קפיצות בחבל",
+  "points": 9,
+  "ageCategory": "younger",
+  "picture": "/pictures/חבל 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f96a"
+  },
+  "desc": "לצאת להליכה עם ההורים",
+  "points": 10,
+  "ageCategory": "younger",
+  "picture": "/pictures/הליכה עם ההורים.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f96b"
+  },
+  "desc": "לאכול ירק אחד בכל ארוחה",
+  "points": 7,
+  "ageCategory": "younger",
+  "picture": "/pictures/ירקות 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f96c"
+  },
+  "desc": "לישון לפחות 9 שעות בלילה",
+  "points": 8,
+  "ageCategory": "younger",
+  "picture": "/pictures/שינה 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f96d"
+  },
+  "desc": "לרוץ 30 דקות בפארק או בחוף",
+  "points": 15,
+  "ageCategory": "adult",
+  "picture": "/pictures/ריצה 2.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f96e"
+  },
+  "desc": "לאכול ארוחת בוקר בריאה עם דגנים מלאים",
+  "points": 10,
+  "ageCategory": "adult",
+  "picture": "/pictures/דגנים מלאים.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f96f"
+  },
+  "desc": "לעשות 3 סטים של 15 שכיבות שמיכה",
+  "points": 12,
+  "ageCategory": "adult",
+  "picture": "/pictures/שכיבות שמיכה 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f970"
+  },
+  "desc": "לשתות 8 כוסות מים במהלך היום",
+  "points": 10,
+  "ageCategory": "adult",
+  "picture": "/pictures/לשתות מים 2.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f971"
+  },
+  "desc": "לצאת לטיול אופניים של 45 דקות",
+  "points": 14,
+  "ageCategory": "adult",
+  "picture": "/pictures/אופנים 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f972"
+  },
+  "desc": "לאכול לפחות 5 פירות וירקות ביום",
+  "points": 12,
+  "ageCategory": "adult",
+  "picture": "/pictures/פירות 2.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f973"
+  },
+  "desc": "לעשות מתיחות במשך 15 דקות לפני השינה",
+  "points": 9,
+  "ageCategory": "adult",
+  "picture": "/pictures/מתיחות 1.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f974"
+  },
+  "desc": "הליכה מהירה של שעה בבוקר או בערב",
+  "points": 15,
+  "ageCategory": "oldest",
+  "picture": "/pictures/הליכה מהירה.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f975"
+  },
+  "desc": "לאכול ארוחה מאוזנת עם חלבון וירקות",
+  "points": 10,
+  "ageCategory": "oldest",
+  "picture": "/pictures/ארוחה מאוזנת.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f976"
+  },
+  "desc": "לשתות מים במקום משקאות ממותקים",
+  "points": 8,
+  "ageCategory": "oldest",
+  "picture": "/pictures/לשתות מים 3.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f977"
+  },
+  "desc": "לעשות תרגילי נשימה והרפיה במשך 10 דקות",
+  "points": 9,
+  "ageCategory": "oldest",
+  "picture": "/pictures/נשימה והרפיה.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f978"
+  },
+  "desc": "לישון לפחות 8 שעות בלילה",
+  "points": 10,
+  "ageCategory": "oldest",
+  "picture": "/pictures/שינה 2.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f979"
+  },
+  "desc": "לאכול דג פעמיים בשבוע",
+  "points": 12,
+  "ageCategory": "oldest",
+  "picture": "/pictures/מנת דג.jpg"
+},
+{
+  "_id": {
+    "$oid": "68da8df31c0a14bab060f97a"
+  },
+  "desc": "לעשות תרגילי שיווי משקל קלים כל יום",
+  "points": 11,
+  "ageCategory": "oldest",
+  "picture": "/pictures/שיווי משקל.jpg"
+}]

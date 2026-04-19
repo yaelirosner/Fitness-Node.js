@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הוספת הטבה</title>
+  <link rel="stylesheet" href="../css/ManegerAddGifts.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+ 
+  <!-- סרגל ראשי -->
+  <nav class="top-bar">
+    <a href="../html/MangerAddTask.html"><i class="fa-solid fa-tasks"></i> הוספת משימה</a>
+    <a href="../html/ManegerAddGifts.html"  ><i class="fa-solid fa-gift"></i> הוספת הטבה/מתנה</a>
+    <a href="../html/clientIntroduce.html"><i class="fa-solid fa-users"></i> ניהול לקוחות</a>
+    <a href="../html/orderIntrouce.html"><i class="fa-solid fa-box"></i> ניהול הזמנות</a>
+    <a href="../html/taskIntroduce.html"><i class="fa-solid fa-list-check"></i> ניהול משימות</a>
+  </nav>
+
+  <!-- רקעים ובועות -->
+  <div class="extra-shape"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+
+  <!-- טופס -->
+  <div class="form-container">
+    <h2>🎁 הוספת הטבה חדשה</h2>
+    <form id="giftForm" enctype="multipart/form-data">
+  <input type="text" id="nameG" placeholder="תיאור ההטבה" required>
+  <label for="picture" class="upload-label">בחר תמונה מהמחשב</label>
+  <input type="file" id="picture" name="picture" accept="image/*" required>
+
+  <!-- תצוגת התמונה -->
+  <div id="preview-container">
+    <img id="preview" style="display:none; max-width:200px; margin:10px auto; border-radius:8px;" />
+  </div>
+
+  <input type="number" id="points" placeholder="נקודות נדרשות" min="0">
+  <input type="number" id="amount" placeholder="כמות זמינה" min="0">
+  <input type="number" id="price" placeholder="מחיר הטבה" min="0">
+  <button type="submit">➕ הוסף הטבה</button>
+</form>
+  </div>
+  <div class="websiteby">
+    WebSite by A&Y&H
+  </div>
+  <script type="module" src="../js/ManegerAddGifts.js"></script>
+</body>
+</html>

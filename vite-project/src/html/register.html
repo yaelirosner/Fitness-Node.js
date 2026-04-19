@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - Fitness</title>
+    <link rel="stylesheet" href="../css/register.css" />
+  </head>
+  <body>
+    <div class="extra-shape"></div>
+
+    <!-- בועות -->
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <div class="form-container">
+      <img src="../image/logo.jpg" alt="Fitness Logo" />
+      <h2>הרשמה ל-Fitness</h2>
+      <form id="registerForm">
+        <input type="text" placeholder="שם מלא" required />
+        <input type="email" placeholder="מייל" required />
+        <input type="password" placeholder="סיסמה (לפחות 8 תווים)" required minlength="8" />
+
+        <input type="text" placeholder="עיר" required />
+        <input type="text" placeholder="רחוב" required />
+
+        <select required>
+          <option value="">בחר קטגוריית גיל</option>
+          <option>צעיר</option>
+          <option>מבוגר</option>
+          <option>גיל הזהב</option>
+        </select>
+
+        <input type="number" placeholder="גובה (ס״מ)" required />
+        <input type="number" placeholder="משקל (ק״ג)" required />
+
+        <button type="submit">הרשמה</button>
+      </form>
+    </div>
+    <div class="websiteby">
+      WebSite by A&Y&H
+    </div>
+    <script type="module" src="/src/js/register.js"></script>
+</body>
+</html>

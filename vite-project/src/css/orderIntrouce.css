@@ -1,0 +1,263 @@
+/* ----- גוף הדף: להקצות מרווח עליון שיכניס את התוכן מתחת לתפריט ----- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  direction: rtl;
+  overflow-y: auto;
+  overflow-x: hidden;
+  /* חשוב: שימי כאן padding-top שווה לגובה ה־nav כדי שהתוכן לא יהיה מתחתיו */
+  padding: 100px 20px 20px 20px; /* 100px = גובה התפריט + רווח — תשני לפי הצורך */
+  box-sizing: border-box;
+  background: #fffde7;
+  position: relative;
+}
+
+.top-bar {
+  position: fixed;      /* מקבע את ה־nav למעלה, רוחב מלא */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: #ffffff;  /* צבע הרקע של התפריט — ניתן לשנות */
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
+
+/* ----- הקונטיינר הפנימי שמרכז את הלינקים בתוך ה־nav ----- */
+.top-bar .nav-inner{
+  max-width: 1200px;       /* רוחב "תוכן" ממורכז */
+  margin: 0 auto;
+  display: flex;
+  justify-content: center; /* ממרכז את הקישורים בתוך ה nav */
+  gap: 35px;
+  padding: 14px 20px;      /* ריווח פנימי בתוך הקונטיינר */
+  box-sizing: border-box;
+}
+
+/* עיצוב יחידי לכל קישור */
+.top-bar a {
+  direction: rtl;
+  color: #689f38;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  display: inline-flex;
+  flex-direction: row-reverse; /* קודם טקסט, אחריו אייקון (RTL) */
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background-color .18s ease, color .18s ease, transform .14s ease;
+}
+.top-bar a:hover,
+.top-bar a.active {
+  background-color: #f2f7e4;
+  color: #33691e;
+  transform: translateY(-1px);
+}
+
+/* במכשירים קטנים: הקטן את הגאפ או ארגן לשורה שנייה */
+@media (max-width: 900px) {
+  .top-bar .nav-inner { gap: 18px; padding: 12px; }
+  .top-bar a { font-size: 0.95rem; padding: 6px 8px; }
+}
+
+/* אם תרצי שה־dashboard-container לא יתנגש עם ה־padding החדש: הורידי או עדכני את margin-top שלו */
+.dashboard-container {
+  margin-top: 0; /* השארת מה שהיה קודם עלולה לדחוף את הכרטיס מעבר למה שנחוץ */
+  /* שאר הסגנון שלך נשאר כפי שהיה */
+}
+
+
+
+/* שכבות צבע אורגניות */
+body::before {
+  content: "";
+  position: absolute;
+  top: -200px;
+  left: -150px;
+  width: 700px;
+  height: 700px;
+  background: #8bc34a;
+  border-radius: 50% 50% 40% 60%;
+  opacity: 0.35;
+  z-index: 1;
+}
+
+body::after {
+  content: "";
+  position: absolute;
+  bottom: -250px;
+  right: -200px;
+  width: 800px;
+  height: 800px;
+  background: #ff9800;
+  border-radius: 60% 40% 50% 50%;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.extra-shape {
+  position: absolute;
+  background: #cddc39;
+  border-radius: 45% 55% 50% 50%;
+  width: 500px;
+  height: 500px;
+  top: 100px;
+  right: -150px;
+  opacity: 0.25;
+  z-index: 1;
+}
+
+/* בועות קטנות */
+.bubble {
+  position: absolute;
+  background-color: rgba(255, 193, 7, 0.25);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: rise 10s linear infinite;
+}
+
+.bubble:nth-child(2) {
+  left: 30%;
+  animation-duration: 12s;
+  width: 15px;
+  height: 15px;
+}
+.bubble:nth-child(3) {
+  left: 60%;
+  animation-duration: 14s;
+  width: 25px;
+  height: 25px;
+}
+.bubble:nth-child(4) {
+  left: 80%;
+  animation-duration: 11s;
+  width: 18px;
+  height: 18px;
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-50px) scale(1);
+    opacity: 0;
+  }
+}
+
+.dashboard-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 900px; /* התאמה לטבלה רחבה יותר */
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.dashboard-container img {
+  width: 120px;
+  max-width: 50%;
+  margin-bottom: 20px;
+}
+
+.dashboard-container h2 {
+  margin-bottom: 25px;
+  color: #689f38;
+  font-size: 1.4rem;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto; /* הוספת גלילה אופקית במידת הצורך */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  text-align: right;
+}
+
+table th,
+table td {
+  padding: 12px 15px;
+  border: 1px solid #cddc39;
+}
+
+table thead th {
+  background-color: #8bc34a;
+  color: white;
+  font-size: 1rem;
+  text-align: center;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f2f7e4; /* צבע שונה לשורות זוגיות */
+}
+
+table tbody tr:hover {
+  background-color: #e6f0d3; /* אפקט ריחוף על שורה */
+}
+
+/* סגנון חדש עבור רשימת המוצרים בתוך התא */
+table td ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+table td li {
+  padding: 2px 0;
+  border-bottom: 1px solid #cddc39;
+}
+
+table td li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+  .dashboard-container {
+    padding: 20px;
+    border-radius: 15px;
+  }
+  .dashboard-container h2 {
+    font-size: 1.2rem;
+  }
+  table th,
+  table td {
+    font-size: 0.8rem;
+    padding: 8px 10px;
+  }
+}
+
+
+
+.websiteby{
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px; /* גובה המלבן */
+  background-color: #d3d0d0;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  line-height: 50px; /* מרכזת את הטקסט אנכית */
+}

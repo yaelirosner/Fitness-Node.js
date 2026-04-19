@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הניקוד שלך</title>
+  <link rel="stylesheet" href="../css/personalarea.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <nav class="top-bar"> 
+    <div class="logo-container">
+     <img src="../image/logo.jpg" alt="לוגו האתר" /> </div>
+      <div class="menu-center-wrapper"> 
+        <div class="menu-links"> 
+          <a href="/src/html/personalarea.html">
+          <i class="fa-solid fa-coins" class="active"></i> הנקודות שלי</a> 
+          <a href="/src/html/task.html" ><i class="fa-solid fa-dumbbell"></i> משימות</a> 
+          <a href="/src/html/gift.html" ><i class="fa-solid fa-gift"></i> מוצרים/הטבות</a>
+           <a href="/src/html/bmi.html" ><i class="fa-solid fa-calculator"></i> מחשבון BMI</a> </div> 
+          </div>
+         </nav>
+
+  <div class="points-container">
+    <h1>כל הכבוד! 🎉</h1>
+    <p>השגת עד כה:</p>
+    <div id="pointsDisplay" class="points-display">0</div>
+  </div>
+  <div class="websiteby">
+    WebSite by A&Y&H
+  </div>
+  <script type="module" src="../js/personalarea.js"></script>
+</body>
+</html>

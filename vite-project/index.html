@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Fitness</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/css/login.css">
+</head>
+<body>
+    <div class="extra-shape"></div>
+    <!-- בועות שקופות שמתנועעות -->
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    
+    <div class="login-container">
+        <img src="./src/image/logo.jpg" alt="Fitness Logo">
+        <h2>ברוכים הבאים לFitness!</h2>
+        <form id="loginForm">
+            <input type="text" placeholder="אמייל" required>
+            <input type="password" placeholder="סיסמה" required>
+            <button type="submit">התחבר</button>
+        </form>
+
+        <div class="links"> 
+            <a href="./src/html/register.html">משתמש חדש? הרשם עכשיו!</a>
+        </div>
+
+        <!-- 👇 כפתור חדש למשתמש לא רשום -->
+        <div class="guest-link">
+            <a href="./src/html/gift.html" class="guest-btn">כניסה כאורח לחנות</a>
+        </div>
+    </div> 
+    <div class="websiteby">
+        WebSite by A&Y&H
+      </div>
+    <script type="module" src="./src/js/login.js"></script>
+</body>
+</html>

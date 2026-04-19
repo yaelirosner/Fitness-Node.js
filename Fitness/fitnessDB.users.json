@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "68c196b5bb2cf85ed6e52918"
+  },
+  "name": "Hilla",
+  "mail": "rivky.aa@gmail.com",
+  "password": "$2b$12$0iWmta7f2ZPKIE9NkcNLyObNsupmIWI3lGCkd48zZKFJ5yvxvDozq",
+  "role": "user",
+  "adress": {
+    "city": "BB",
+    "street": "Hevron"
+  },
+  "cat_age": "younger",
+  "weight": 52,
+  "height": 168,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c81f383c6dba93fcd045fc"
+  },
+  "name": "HYA",
+  "mail": "123@gmail.com",
+  "password": "$2b$12$.IHVFGwgFr33zxvRyHJd5.h1klF/ej6jjZpduz6OUn4vPG8bs/dHm",
+  "role": "admin",
+  "cat_age": "younger",
+  "weight": 50,
+  "height": 55,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68cad31e637d795aa175600e"
+  },
+  "name": "אפרת",
+  "mail": "561@gmail.com",
+  "password": "$2b$12$Hcqbkkj8eKzUNL.25Xh/IeGztMCAB83QjZU4UsyGQWwxTZ07o/Nkq",
+  "role": "user",
+  "adress": {
+    "city": "רחובות",
+    "street": "נתן הנביא"
+  },
+  "cat_age": "adult",
+  "weight": 52,
+  "height": 190,
+  "points": 45,
+  "arrTask": [
+    {
+      "_id": {
+        "$oid": "68b560035827441c79920352"
+      },
+      "desc": "לתרגל יוגה להרפיית שרירים ומניעת כאבים",
+      "points": 0
+    },
+    {
+      "_id": {
+        "$oid": "68c87a5b37a9ff86b71c1831"
+      },
+      "desc": "קפוץ 200 קפיצות נמוכות במשך 2 דקות",
+      "points": 30
+    },
+    {
+      "_id": {
+        "$oid": "68cc77f77738a9ddc8a132f0"
+      },
+      "desc": "פלאנק דקה",
+      "points": 15
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f4100df667e67d8a631f39"
+  },
+  "name": "יעלי",
+  "mail": "1@gmail.com",
+  "password": "$2b$12$rslcWFBHyzLJGPLJKZH2cubNQSyLBwgkX7jh0u43bifR7YQrXq6Vy",
+  "role": "user",
+  "adress": {
+    "city": "נתיבות",
+    "street": "חפץ חיים"
+  },
+  "cat_age": "younger",
+  "weight": 60,
+  "height": 180,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f4103bf667e67d8a631f3b"
+  },
+  "name": "הילה",
+  "mail": "2@gmail.com",
+  "password": "$2b$12$P84A17yOy/lbOg5u3Wq9bu/hQedOoBmEu.1SOFuq/mOq.ckK5kNu2",
+  "role": "user",
+  "adress": {
+    "city": "ירושלים",
+    "street": "דבורה הנביאה"
+  },
+  "cat_age": "oldest",
+  "weight": 46,
+  "height": 156,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41066f667e67d8a631f3d"
+  },
+  "name": "מיכל",
+  "mail": "3@gmail.com",
+  "password": "$2b$12$lUzywpSs/AN3yhl70jrXXe46VP36muDqVhdxtltbnUQA3/SsbNoA.",
+  "role": "user",
+  "adress": {
+    "city": "בני ברק",
+    "street": "בן פתחיה"
+  },
+  "cat_age": "adult",
+  "weight": 60,
+  "height": 175,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41098f667e67d8a631f3f"
+  },
+  "name": "אילה",
+  "mail": "4@gmail.com",
+  "password": "$2b$12$xamT5ZX.bJkHBtFi7xV4ruL.yYwsJdLcmozN46kTE8NbQAzQeqyX.",
+  "role": "user",
+  "adress": {
+    "city": "פתח תקווה",
+    "street": "חפץ מורדכי"
+  },
+  "cat_age": "adult",
+  "weight": 60,
+  "height": 168,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f410baf667e67d8a631f41"
+  },
+  "name": "חיה",
+  "mail": "5@gmail.com",
+  "password": "$2b$12$yk4LniGTmL7ehp7iaKW5le0BoPDmCcfkOStNm29fr5xfAI1wQsjrO",
+  "role": "user",
+  "adress": {
+    "city": "בית שמש",
+    "street": "שדרות האמוראים"
+  },
+  "cat_age": "younger",
+  "weight": 50,
+  "height": 157,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f410ecf667e67d8a631f43"
+  },
+  "name": "שיפרה",
+  "mail": "09@gmail.com",
+  "password": "$2b$12$3VJI1B5LSyeIG..V6g.z2.j4pXMR0dvnIDgYIoHCr9BFAsws9htbC",
+  "role": "user",
+  "adress": {
+    "city": "אלעד",
+    "street": "יהושע בן נון"
+  },
+  "cat_age": "oldest",
+  "weight": 90,
+  "height": 178,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41112f667e67d8a631f45"
+  },
+  "name": "רחלי",
+  "mail": "155@gmail.com",
+  "password": "$2b$12$ZD2XyVM/mrsO7wze9q8RQeW.KOVrh4KnTRJ8pbfXEFyaNJpeS16s2",
+  "role": "user",
+  "adress": {
+    "city": "נתיבות",
+    "street": "חוני המעגל"
+  },
+  "cat_age": "oldest",
+  "weight": 87,
+  "height": 170,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41142f667e67d8a631f47"
+  },
+  "name": "חני",
+  "mail": "42@gmail.com",
+  "password": "$2b$12$0B6qU3/FGjOJG03sDzCbsemtrc28D3f325tXY/skgSMYY3tVQET4O",
+  "role": "user",
+  "adress": {
+    "city": "גדרה",
+    "street": "מתתיהו"
+  },
+  "cat_age": "younger",
+  "weight": 98,
+  "height": 178,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f4115ff667e67d8a631f49"
+  },
+  "name": "טובי",
+  "mail": "22123@gmail.com",
+  "password": "$2b$12$27NQmCD7ETsxRg3h9SV6bOp6iewGUG.i0IPNhAX6pkgu3qim19zfq",
+  "role": "user",
+  "adress": {
+    "city": "בני ברק",
+    "street": "רבי עקיבא"
+  },
+  "cat_age": "adult",
+  "weight": 120,
+  "height": 190,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f4118cf667e67d8a631f4b"
+  },
+  "name": "תמר",
+  "mail": "12333@gmail.com",
+  "password": "$2b$12$lWQ6G35Rl8/vj.XnHf28meKTx8keBCRVBPKYJvLyk66jKC8en4v3u",
+  "role": "user",
+  "adress": {
+    "city": "קרית ספר",
+    "street": "כהנמן"
+  },
+  "cat_age": "younger",
+  "weight": 80,
+  "height": 170,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f411b9f667e67d8a631f4d"
+  },
+  "name": "שושי",
+  "mail": "333123@gmail.com",
+  "password": "$2b$12$p7ESy.4Phg2WJOp/Qns/buAscPQ5qwkjnwKF97zplDHpDibKlRhRa",
+  "role": "user",
+  "adress": {
+    "city": "קרית ספר",
+    "street": "דבורה הביאה 13"
+  },
+  "cat_age": "adult",
+  "weight": 56,
+  "height": 174,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f411dff667e67d8a631f4f"
+  },
+  "name": "דניאלה",
+  "mail": "33333123@gmail.com",
+  "password": "$2b$12$3wQXPonnC9Q9IVyCiNUa/.jLxmvIqcatHF.GpkqyEIO/GcHgRf5QS",
+  "role": "user",
+  "adress": {
+    "city": "טבריה",
+    "street": "שמואל הנביא 4"
+  },
+  "cat_age": "oldest",
+  "weight": 74,
+  "height": 174,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41201f667e67d8a631f51"
+  },
+  "name": "דסי",
+  "mail": "122223@gmail.com",
+  "password": "$2b$12$PtbBA8.iW5aazOie.eqs7eMi2poifGQnkWUFYhO4eiIBPlZJfRg1O",
+  "role": "user",
+  "adress": {
+    "city": "חיפה",
+    "street": "החלוצים 4"
+  },
+  "cat_age": "oldest",
+  "weight": 100,
+  "height": 180,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41225f667e67d8a631f53"
+  },
+  "name": "ריקי",
+  "mail": "22222123@gmail.com",
+  "password": "$2b$12$r6Oq09hLgOUg12jSa8CSh.rCc6VMNEHijHxwCqS.j3GVN5OpqjHom",
+  "role": "user",
+  "adress": {
+    "city": "גבעת שמואל",
+    "street": "טבריה 7"
+  },
+  "cat_age": "younger",
+  "weight": 80,
+  "height": 156,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f41247f667e67d8a631f55"
+  },
+  "name": "רוני",
+  "mail": "1222223@gmail.com",
+  "password": "$2b$12$j8am16/i1R7owRpPnQlUkeGT5Yolvei.dvweJvf7x2OgZaKmNy7LW",
+  "role": "user",
+  "adress": {
+    "city": "ירושלים",
+    "street": "יפו 90"
+  },
+  "cat_age": "adult",
+  "weight": 90,
+  "height": 167,
+  "points": 0,
+  "arrTask": [],
+  "__v": 0
+}]

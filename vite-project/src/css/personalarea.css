@@ -1,0 +1,352 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    direction: rtl;
+    background: #fffde7;
+    overflow-x: hidden;
+    position: relative;
+    /* הוספנו flex כדי למרכז את הכרטיס (במסכים גדולים) */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* יישור אופקי למרכז */
+    padding: 0;
+    box-sizing: border-box;
+    padding-bottom: 60px;
+}
+
+/* כרטיס */
+.points-container {
+    text-align: center;
+    background: white;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 1s ease-out;
+    /* שינוי מרכזי: הסרת מיקום מוחלט לטובת גמישות */
+    margin-top: 50px; /* רווח מהתפריט העליון */
+    width: 90%;
+    max-width: 450px; /* הגבלה לרוחב קריא */
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #4caf50;
+    font-size: 3em;
+    margin-bottom: 10px;
+    animation: bounceIn 1s;
+}
+
+p {
+    color: #555;
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+.points-display {
+    font-size: 5em;
+    font-weight: bold;
+    color: #ff9800;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    animation: popIn 1.5s ease-in-out;
+}
+
+.top-bar {
+    direction: rtl;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%; /* וודא תפיסת רוחב מלאה */
+    box-sizing: border-box;
+}
+
+/* קונטיינר מרכזי להחזקת הקישורים (לצורך מיקום) */
+.menu-center-wrapper {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* לוגו */
+.logo-container {
+    order: 3;
+}
+.logo-container img {
+    width: 50px;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+.logo-container img:hover {
+    transform: scale(1.05);
+}
+
+/* קישורים */
+.menu-links {
+    display: flex;
+    gap: 25px;
+}
+.menu-links a {
+    color: #4a6c2e; /* ירוק כהה */
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 1rem;
+    display: inline-flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: 8px; /* **פחות מעוגל** */
+    position: relative;
+    transition: all 0.3s ease; /* אנימציה איטית יותר */
+}
+
+/* דף פעיל - צבע אחיד (קוו תחתון) */
+.menu-links a.active {
+    color: #558b2f; /* צבע טקסט ירוק חזק */
+    font-weight: bold;
+    background-color: transparent; /* **רקע שקוף** */
+}
+/* קו תחתון ירוק מודגש לעמוד הפעיל */
+.menu-links a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 80%;
+    height: 3px; /* קו עבה יותר */
+    background: #8bc34a; /* צבע ירוק הדגשה */
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+
+/* אפקט ריחוף חדש (hover) */
+.menu-links a:hover {
+    color: #8bc34a; /* **שינוי צבע טקסט לריחוף** */
+    background-color: transparent; /* אין רקע לריחוף */
+    transform: none; /* **מבטל תנועה אנכית** */
+}
+
+/* אנימציה בריחוף - קו תחתון קטן שמופיע */
+.menu-links a:not(.active)::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 50%; /* מתחיל מהאמצע */
+    transform: translateX(50%);
+    width: 0%;
+    height: 2px;
+    background: #cddc39; /* ירוק בהיר יותר לריחוף */
+    transition: width 0.3s ease;
+}
+.menu-links a:not(.active):hover::after {
+    width: 60%; /* **הקו גדל בריחוף** */
+}
+
+
+/* אנימציות */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.websiteby {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: #d3d0d0;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    z-index: 1000;
+}
+
+/*
+  ==========================================================
+  רספונסיביות - מכשירים קטנים (עד 768px)
+  ==========================================================
+*/
+@media (max-width: 768px) {
+    /* התפריט הופך לטורי */
+    .top-bar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 15px 15px;
+    }
+    .logo-container {
+        order: 1;
+        margin-bottom: 10px;
+    }
+    .menu-center-wrapper {
+        order: 2;
+        width: 100%;
+    }
+    .menu-links {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    .logo-container img {
+        width: 80px;
+    }
+   
+    /* כרטיס הניקוד */
+    .points-container {
+        padding: 30px;
+        margin-top: 30px;
+        max-width: 350px;
+    }
+    h1 {
+        font-size: 2.5em;
+    }
+    p {
+        font-size: 1.2em;
+    }
+    .points-display {
+        font-size: 4em;
+    }
+
+    /* פוטר */
+    .websiteby {
+        height: 40px;
+        line-height: 40px;
+        font-size: 0.8rem;
+    }
+}
+
+/*
+  ==========================================================
+  רספונסיביות - iPad Air (טאבלט) - מ-821px ומעלה
+  ==========================================================
+*/
+@media (min-width: 821px) {
+    /* התאמות תפריט עליון לרוחב טאבלט */
+    .top-bar {
+        padding: 15px 50px;
+    }
+    .logo-container img {
+        width: 60px;
+    }
+    .menu-links {
+        gap: 40px;
+    }
+    .menu-links a {
+        font-size: 1.05rem;
+    }
+
+    /* כרטיס הניקוד */
+    .points-container {
+        max-width: 550px; /* רחב יותר בטאבלט */
+        padding: 60px;
+        margin-top: 100px; /* יותר מרווח מהתפריט */
+    }
+    h1 {
+        font-size: 4em;
+    }
+    p {
+        font-size: 1.6em;
+    }
+    .points-display {
+        font-size: 6em;
+    }
+
+    /* פוטר */
+    .websiteby {
+        height: 50px;
+        line-height: 50px;
+        font-size: 0.95rem;
+    }
+}
+
+
+/*
+  ================================================================
+  רספונסיביות - מסך מחשב רחב (Desktop, כדוגמת PHILIPS 243V) - מ-1200px ומעלה
+  ================================================================
+*/
+@media (min-width: 1200px) {
+    /* התאמות תפריט עליון */
+    .top-bar {
+        padding: 20px 80px;
+    }
+    .logo-container img {
+        width: 70px;
+    }
+    .menu-links {
+        gap: 50px;
+    }
+    .menu-links a {
+        font-size: 1.15rem;
+    }
+
+    /* כרטיס הניקוד - מרכז חזותי וגדול */
+    .points-container {
+        max-width: 650px; /* רוחב נוח למסך גדול */
+        padding: 80px;
+        margin-top: 150px; /* מיקום נמוך יותר במרכז העמוד הגדול */
+    }
+    h1 {
+        font-size: 5em;
+    }
+    p {
+        font-size: 2em;
+    }
+    .points-display {
+        font-size: 7em;
+    }
+
+    /* פוטר */
+    .websiteby {
+        height: 60px;
+        line-height: 60px;
+        font-size: 1rem;
+    }
+}
